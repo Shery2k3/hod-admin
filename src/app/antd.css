@@ -1,0 +1,203 @@
+ANTD STYLYING
+
+.ant-card {
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  background: linear-gradient(to bottom right, #404040, #40404000 50%);
+  box-shadow: var(--shadow-1);
+  z-index: 1;
+}
+
+.ant-btn-variant-solid {
+  color: #ffffff !important;
+  font-weight: 600 !important;
+}
+
+.ant-tooltip-inner {
+  color: #fff !important;
+}
+
+.ant-card::before {
+  content: "";
+  position: absolute;
+  top: 1px;
+  right: 1px;
+  bottom: 1px;
+  left: 1px;
+  background: var(--card-background);
+  border-radius: inherit;
+  z-index: -1;
+}
+
+.ant-card-head {
+  background-color: #40404081 !important;
+  border-bottom: 1px solid #404040 !important;
+  border-radius: 12px 12px 0 0 !important;
+}
+
+.ant-drawer .ant-drawer-content {
+  background-color: #1e1e1f !important;
+}
+
+.ant-modal-header {
+  background: none !important;
+  margin-bottom: 24px !important;
+}
+
+.ant-modal-title {
+  font-size: 18px !important;
+  background-color: none !important;
+}
+
+.ant-modal-wrap {
+  background-color: #00000084;
+  backdrop-filter: blur(5px);
+}
+
+.ant-drawer .ant-drawer-mask {
+  background-color: #00000050;
+  backdrop-filter: blur(5px);
+}
+
+.ant-modal-content {
+  background-color: #1c1c1ce3 !important;
+  backdrop-filter: blur(5px);
+  border: 1px solid var(--border-color);
+  border-radius: 12px !important;
+  box-shadow: var(--shadow-1);
+  margin: 24px 0;
+}
+
+.ant-statistic-title {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #8c8c8c !important;
+}
+
+.ant-statistic-content {
+  font-size: 1.5rem;
+  font-weight: 800;
+  font-family: var(--font-poppins);
+}
+
+.ant-statistic-content-prefix {
+  margin-right: 8px;
+  font-size: 1.2rem;
+}
+
+.ant-btn-color-primary,
+.ant-btn-color-dangerous {
+  box-shadow: none;
+}
+
+/* Form Styling */
+.ant-segmented {
+  background-color: #1e1e1f;
+}
+
+.ant-segmented-item-selected {
+  color: var(--color-background) !important;
+}
+
+.ant-select-arrow {
+  color: #fff !important;
+}
+
+.ant-picker-suffix {
+  color: #fff !important;
+}
+
+.ant-progress .ant-progress-inner {
+  background-color: var(--color-background) !important;
+}
+
+.ant-popover-inner {
+  background-color: var(--color-background) !important;
+}
+
+.ant-color-picker-trigger {
+  background: var(--color-background) !important;
+  border: none !important;
+}
+
+.ant-color-picker-trigger
+  .ant-color-picker-color-block
+  .ant-color-picker-color-block-inner {
+  box-shadow: none !important;
+}
+
+.ant-message .ant-message-notice-content {
+  color: #ffffff !important;
+  padding: 12px 16px;
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  background: linear-gradient(
+    to bottom right,
+    #404040,
+    #40404000 50%
+  ) !important;
+  box-shadow: var(--shadow-1);
+  z-index: 1;
+}
+
+.ant-message .ant-message-notice-content::before {
+  content: "";
+  position: absolute;
+  top: 1px;
+  right: 1px;
+  bottom: 1px;
+  left: 1px;
+  background: var(--card-background) !important;
+  border-radius: inherit;
+  z-index: -1;
+}
+
+.ant-dropdown .ant-dropdown-menu {
+  background-color: #404040 !important;
+}
+
+.ant-picker .ant-picker-separator {
+  color: #ffffff8a !important;
+}
+.ant-picker-dropdown .ant-picker-cell-in-view.ant-picker-cell-in-range::before {
+  background-color: #404040 !important;
+}
+
+li.ant-picker-time-panel-cell-selected .ant-picker-time-panel-cell-inner {
+  background-color: #404040 !important;
+}
+
+.ant-descriptions-item-label {
+  color: #fff !important;
+  background-color: #ffffff00 !important;
+}
+
+.ant-tabs-card >.ant-tabs-nav .ant-tabs-tab{
+  border: none !important;
+}
+
+.ant-tabs-top >.ant-tabs-nav::before {
+  border-bottom: none !important;
+}
+
+.ant-popover .ant-popover-arrow:before{
+  background: var(--color-background) !important;
+}
+
+@media screen and (max-width: 580px) {
+  .ant-statistic-title {
+    font-size: 0.8rem;
+  }
+
+  .ant-statistic-content {
+    font-size: 1.2rem;
+  }
+
+  .ant-statistic-content-prefix {
+    font-size: 1rem;
+    margin-right: 4px;
+  }
+}
